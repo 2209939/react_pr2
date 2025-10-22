@@ -1,0 +1,28 @@
+.header {
+    padding: 1rem 0;
+    color: black;
+}
+
+header {
+    display: flex;
+    justify-content: center;
+    background-color: #673D25;
+}
+
+.header_inner {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 1rem;
+}
+
+.nav {
+    display: flex;
+    gap: 3rem;
+    align-items: center;
+}
+
+.logo img {
+    width: 61px;
+}
+
