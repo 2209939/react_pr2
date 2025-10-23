@@ -1,46 +1,74 @@
 .rassylks {
-    width: 64.9rem;
-    height: 31.5rem;
-    background-color: white;
+    /* Sizing and layout */
+    width: 100%;
+    max-width: 70rem;
+    height: 20rem;
+    margin: 3rem auto;
+    padding: 2rem 3rem;
+
+    /* Background image with soft white overlay */
+    background: linear-gradient(rgba(255, 255, 255, 0.72), rgba(255, 255, 255, 0.72)),
+      url('/banner.png') center/cover no-repeat;
+    border-radius: 0.75rem;
+
+    /* Stack content like the reference */
     display: flex;
-    align-items: center;
-    justify-content: center;
     flex-direction: column;
-    gap: 2rem;
-    margin-top: 5rem;
-    margin-left: 16rem;
-    border-radius: 0.5rem;
-    margin-bottom: 3rem;
+    align-items: flex-start;
+    justify-content: center;
+    gap: 0.9rem;
 }
 
 
 .title{
-    text-align: center;
-    display: flex;
-    align-items: center;
-    margin-top: 4.2rem;
-    color: #A98B54;
-    margin-bottom: 2.8rem;
+    margin: 0 0 0.6rem 0;
+    color: #4b2a1b; /* deep coffee brown */
+    text-transform: uppercase;
+    letter-spacing: 0.04em;
+    line-height: 1.12;
+    font-size: clamp(1.6rem, 2vw + 1rem, 2.8rem);
 }
 
-input{
-    width: 44.6rem;
-    height: 3.9rem;
-    background-color: #D9D9D9;
-    padding: 1.7rem;
+.rassylks input{
+    width: min(22rem, 90%);
+    height: 2.8rem;
+    border-radius: 0.75rem;
+    border: 2px solid rgba(75, 42, 27, 0.6);
+    background: transparent;
+    padding: 0 1rem;
+    color: #4b2a1b;
+    outline: none;
+    transition: border-color 0.2s ease, background-color 0.2s ease;
 }
 
-button{
-     padding: 0.8rem 2rem;
-    background-color: #A98B54;
-    border-radius: 4px;
-    color: aliceblue;
-    align-items: center;
-     width: 44.6rem;
-    height: 3.9rem;
-    display: flex;
-    justify-content: center;
-    font-size: 1.5rem;
-    margin-left: 50rem;
-    margin-bottom: 4.4rem;
+.rassylks input::placeholder{
+    color: rgba(75, 42, 27, 0.7);
+}
+
+.rassylks input:focus{
+    background-color: rgba(255, 255, 255, 0.9);
+    border-color: #4b2a1b;
+}
+
+.rassylks button{
+    align-self: flex-start;
+    margin-top: 0.4rem;
+    padding: 0.9rem 2rem;
+    background-color: #4b2a1b; /* coffee brown */
+    border-radius: 999px; /* pill */
+    color: #ffffff;
+    border: none;
+    font-size: 1rem;
+    cursor: pointer;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.15);
+    transition: background-color 0.2s ease, box-shadow 0.2s ease, transform 0.05s ease;
+}
+
+.rassylks button:hover{
+    background-color: #3d2217;
+    box-shadow: 0 6px 14px rgba(0,0,0,0.18);
+}
+
+.rassylks button:active{
+    transform: translateY(1px);
 }
